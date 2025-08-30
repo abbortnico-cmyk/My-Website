@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Solutions & Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; background-color: #111827; color: #f7f9fc; }
+
+    .bg-neon-purple { background-color: #AF3BFF; }
+    .hover\:bg-neon-purple-darker:hover { background-color: #8C2ED4; }
+    .bg-neon-blue { background-color: #00FFFF; }
+    .bg-neon-pink { background-color: #FF008C; }
+
+    @keyframes pulse-glow {
+      0%,100% { opacity:0.25; transform:scale(1); }
+      50% { opacity:0.45; transform:scale(1.1); }
+    }
+    .pulse-glow { animation: pulse-glow 6s ease-in-out infinite; }
+    .pulse-delay-1 { animation-delay:0s; }
+    .pulse-delay-2 { animation-delay:2s; }
+    .pulse-delay-3 { animation-delay:4s; }
+
+    .section-separator { border-top:2px solid #333; margin-top:8rem; padding-top:8rem; }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+<!-- Header -->
+<header class="bg-gray-800 shadow-lg sticky top-0 z-50">
+  <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <a href="#" class="font-bold text-xl text-neon-blue">AI Solutions</a>
+    <div class="space-x-4">
+      <a href="#business" class="text-gray-400 hover:text-neon-blue transition-colors">Business</a>
+      <a href="#education" class="text-gray-400 hover:text-neon-blue transition-colors">Education</a>
+      <a href="#contact" class="bg-neon-purple text-white px-4 py-2 rounded-full hover:bg-neon-purple-darker">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="relative text-center py-24 overflow-hidden">
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute top-20 left-1/4 w-96 h-96 bg-pink-500 rounded-full mix-blend-screen filter blur-3xl opacity-30 pulse-glow pulse-delay-1"></div>
+    <div class="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-purple-600 rounded-full mix-blend-screen filter blur-3xl opacity-30 pulse-glow pulse-delay-2"></div>
+    <div class="absolute top-1/3 right-0 w-80 h-80 bg-cyan-400 rounded-full mix-blend-screen filter blur-3xl opacity-30 pulse-glow pulse-delay-3"></div>
+  </div>
+  <div class="container mx-auto relative z-10 px-4">
+    <h1 class="text-5xl md:text-6xl font-bold mb-4 text-neon-pink">Empowering Your Future with AI</h1>
+    <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8">AI Consultancy for businesses + hands-on AI education for kids (6-10).</p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4">
+      <a href="#business" class="bg-neon-purple text-white px-8 py-3 rounded-full font-bold hover:bg-neon-purple-darker">For Businesses</a>
+      <a href="#education" class="bg-transparent border-2 border-neon-blue text-white px-8 py-3 rounded-full hover:bg-neon-blue hover:text-gray-900">For Kids</a>
+    </div>
+  </div>
+</section>
+
+<!-- Business Section -->
+<section id="business" class="container mx-auto px-4 py-20">
+  <h2 class="text-4xl font-bold text-center mb-12 text-neon-blue">AI Consultancy & Automation</h2>
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 border border-gray-700 hover:scale-105 transform transition"> 
+      <h3 class="text-2xl font-bold mb-2 text-neon-purple">Boost Productivity</h3>
+      <p class="text-gray-400">Automate repetitive tasks and free your team for strategy and innovation.</p>
+    </div>
+    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 border border-gray-700 hover:scale-105 transform transition">
+      <h3 class="text-2xl font-bold mb-2 text-neon-purple">Unlock Data Insights</h3>
+      <p class="text-gray-400">Analyze complex data sets to drive faster business decisions.</p>
+    </div>
+    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 border border-gray-700 hover:scale-105 transform transition">
+      <h3 class="text-2xl font-bold mb-2 text-neon-purple">Reduce Costs</h3>
+      <p class="text-gray-400">Optimize resources, manage inventory, and cut manual overhead.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="relative container mx-auto px-4 py-20 overflow-hidden section-separator">
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute top-1/2 left-0 w-80 h-80 bg-pink-500 rounded-full mix-blend-screen filter blur-3xl opacity-20 pulse-glow pulse-delay-1"></div>
+    <div class="absolute bottom-0 right-0 w-[600px] h-[600px] bg-purple-600 rounded-full mix-blend-screen filter blur-3xl opacity-20 pulse-glow pulse-delay-2"></div>
+    <div class="absolute top-0 right-1/3 w-96 h-96 bg-cyan-400 rounded-full mix-blend-screen filter blur-3xl opacity-20 pulse-glow pulse-delay-3"></div>
+  </div>
+  <h2 class="text-4xl font-bold text-center mb-4 text-neon-blue relative z-10">AI Academy For Kids</h2>
+  <h3 class="text-3xl font-semibold text-center mb-10 text-neon-pink relative z-10">Hands-on AI Learning</h3>
+  <div class="grid md:grid-cols-2 gap-8 relative z-10">
+    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 border border-gray-700 hover:scale-105 transform transition">
+      <h3 class="text-2xl font-bold mb-2 text-neon-purple">AI Fundamentals & Ethics</h3>
+      <p class="text-gray-400">Learn how AI works and the ethical considerations for beginners.</p>
+    </div>
+    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 border border-gray-700 hover:scale-105 transform transition">
+      <h3 class="text-2xl font-bold mb-2 text-neon-purple">Practical Prompt Engineering</h3>
+      <p class="text-gray-400">Communicate with AI tools like ChatGPT to create text, code, and content.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container mx-auto px-4 py-20 section-separator">
+  <h2 class="text-4xl font-bold text-center mb-8 text-neon-blue">Get in Touch</h2>
+  <div class="max-w-xl mx-auto bg-gray-800 rounded-2xl shadow-xl p-8 border border-gray-700">
+    <div class="mb-6 text-center">
+      <p class="text-gray-200 font-semibold">Nazreen Parak</p>
+      <p class="text-gray-400">Call: 079223743</p>
+      <p class="text-gray-400">Email: abbortnico@gmail.com</p>
+    </div>
+    <form id="contact-form" class="space-y-4">
+      <input type="text" id="name" placeholder="Full Name" class="w-full px-4 py-2 rounded-xl bg-gray-700 border border-gray-600 focus:ring-2 focus:ring-neon-purple">
+      <input type="email" id="email" placeholder="Email Address" class="w-full px-4 py-2 rounded-xl bg-gray-700 border border-gray-600 focus:ring-2 focus:ring-neon-purple">
+      <textarea id="message" rows="4" placeholder="Message" class="w-full px-4 py-2 rounded-xl bg-gray-700 border border-gray-600 focus:ring-2 focus:ring-neon-purple"></textarea>
+      <button type="submit" class="w-full bg-neon-purple text-white px-6 py-3 rounded-xl hover:bg-neon-purple-darker">Send Message</button>
+    </form>
+    <div id="form-feedback" class="mt-4 text-center font-semibold"></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white py-8 text-center mt-16">
+  <p class="text-gray-400">&copy; 2024 AI Solutions. All rights reserved.</p>
+  <div class="mt-4 text-sm text-gray-600">Proudly designed and built for the future.</div>
+</footer>
+
+<!-- Form JS -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.getElementById('contact-form');
+  const feedback = document.getElementById('form-feedback');
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    if(!name || !email || !message){
+      feedback.textContent = "Please fill out all fields.";
+      feedback.classList.remove('text-green-500');
+      feedback.classList.add('text-red-500');
+      return;
+    }
+
+    feedback.textContent = "Thank you for your message! We'll get back to you soon.";
+    feedback.classList.remove('text-red-500');
+    feedback.classList.add('text-green-500');
+    form.reset();
+
+    console.log('Form submitted:', {name, email, message});
+  });
+});
+</script>
+
+</body>
+</html>
